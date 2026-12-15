@@ -2,6 +2,8 @@
 
 Double-click **Puff.html** to run the original DOS Puff 2.1 in your browser. The HTML contains Puff and the DOSBox WebAssembly emulator. It runs offline, and circuit analysis happens in your browser.
 
+A portable native **64-bit Windows build** is also available as [`Puff-Windows-x64.zip`](Puff-Windows-x64.zip). Extract the whole folder and run `puff.exe` or `Start Puff.cmd`; the archive includes the examples, manual, and source code.
+
 ## Display
 
 Puff's original panels share one large display with high-DPI smoothing. The desktop layout sizes itself to the available browser space, including a normal Firefox window on a 1920×1080 screen.
